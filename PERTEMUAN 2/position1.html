@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      height: 2500px;
+    }
+    .static {
+      position: static;
+      border: 1px solid black;
+    }
+    .relative {
+      position: relative;
+      top: 20px;
+      border: 1px solid blue;
+    }
+    .absolute {
+      position: absolute;
+      top: 80px;
+      right: 0px;
+      width: 200px;
+      height: 100px;
+      border: 1px solid red;
+    }
+    .fixed {
+      position: fixed;
+      bottom: 0px;
+      right: 0px;
+      border: 1px solid yellow;
+    }
+  </style>
+</head>
+<body>
+  <div class="static">
+    This div element has position: static;
+  </div>
+
+  <div class="relative">
+    This div element has position: relative;
+  </div>
+
+  <div class="absolute">
+    This div element has position: absolute;
+  </div>
+
+  <div class="fixed">
+    This div element has position: fixed;
+  </div>
+</body>
+</html>
